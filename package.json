@@ -5,6 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "lint": "npm exec --yes --package eslint@9 -- eslint .",
+    "test": "node --test",
     "build": "vite build",
     "preview": "vite preview"
   },
