@@ -14,6 +14,7 @@ export default [
         window: "readonly",
         document: "readonly",
         localStorage: "readonly",
+        sessionStorage: "readonly",
         console: "readonly",
         URL: "readonly",
         URLSearchParams: "readonly",
